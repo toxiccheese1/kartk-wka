@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="kartkówka.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label Text="Profil użytkownika"/>
+            <Label Text="Imię:"/>
+            <Entry Placeholder="Wpisz imię" Text="{Binding Imie}"/>
+            <Label Text="Nazwisko:"/>
+            <Entry Placeholder="Wpisz nazwisko" Text="{Binding Nazwisko}"/>
+            <Label Text="Email:"/>
+            <Entry Placeholder="adres@domena.pl" Text="{Binding Email}"/>
+            <Label Text="Telefon:"/>
+            <Entry Placeholder="9 cyfr" Text="{Binding Telefon}"/>
+            <Label Text="Data urodzenia:"/>
+            <DatePicker MaximumDate="12.02.2026"/>
+            <HorizontalStackLayout Spacing="10" Margin="20">
+                <Button x:Name="profilBtn" Text="ZAPISZ PROFIL" BackgroundColor="gray" CornerRadius="10" BorderColor="black"/>
+                <Button Text="WYCZYŚĆ" BackgroundColor="gray" CornerRadius="10" BorderColor="black"/>
+            </HorizontalStackLayout>
+            
+            <HorizontalStackLayout Spacing="20" Margin="40" HorizontalOptions="Center">
+                <Label Text="Imię: "/>
+                <Label Text="{Binding Imie}"/>
+                <Label Text="Nazwisko: "/>
+                <Label Text="{Binding Nazwisko}"/>
+                <Label Text="Email: "/>
+                <Label Text="{Binding Email}"/>
+                <Label Text="Telefon: "/>
+                <Label Text="{Binding Telefon}"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
